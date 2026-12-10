@@ -129,3 +129,30 @@ No. It's a separate guide app. It doesn't read, change or connect to League of L
 ## Disclaimer
 
 League of Legends and all related champions, items, runes and artwork are trademarks and copyrighted works of **Riot Games, Inc.** This is an unofficial fan-made guide and isn't endorsed by Riot Games.
+
+## ❤️ Support This Project
+
+If you find this project useful, please consider supporting its continued development.
+
+### 💰 Cryptocurrency Donations
+
+You can support this project using USDT:
+
+| Network | Cryptocurrency | Wallet Address |
+|---|---|---|
+| TRON (TRC-20) | USDT | `TNbcbgKBS7EfPZEAQohc4Tsga1aWgNDd5k` |
+| Ethereum (ERC-20) | USDT | `0x0420646accc9de9bb56df8b7a80744353b1ffff7` |
+
+**Important:** Please ensure you select the correct network when sending donations. Sending funds through an unsupported network may result in permanent loss.
+
+### ⭐ Other Ways to Support
+
+- ⭐ Give this repository a Star.
+- 🔀 Share this project with other developers.
+- 🐛 Report bugs and suggest improvements.
+- 🤝 Contribute code through Pull Requests.
+- 📢 Help spread the word about this project.
+
+**Thank you for supporting open-source development!**
+
+Your generosity makes a difference. ❤️
